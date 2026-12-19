@@ -1,87 +1,155 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-labelledby="title desc">
-  <title id="title">Saksham skx56 developer profile</title>
-  <desc id="desc">Animated dark GitHub profile banner with identity details on the left and About Me details on the right.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#030712"/><stop offset=".52" stop-color="#091426"/><stop offset="1" stop-color="#07131c"/></linearGradient>
-    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#7c3aed"><animate attributeName="stop-color" values="#7c3aed;#22d3ee;#10b981;#7c3aed" dur="7s" repeatCount="indefinite"/></stop><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#10b981"/></linearGradient>
-    <linearGradient id="shine" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".48" stop-color="#fff" stop-opacity=".12"/><stop offset=".52" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1.5 0" dur="6s" repeatCount="indefinite"/></linearGradient>
-    <radialGradient id="orb"><stop stop-color="#22d3ee" stop-opacity=".20"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
-    <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
-    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="clip"><rect x="1" y="1" width="1178" height="608" rx="25"/></clipPath>
-    <pattern id="noise" width="80" height="80" patternUnits="userSpaceOnUse"><circle cx="9" cy="12" r=".55" fill="#fff" opacity=".12"/><circle cx="57" cy="41" r=".45" fill="#fff" opacity=".1"/><circle cx="33" cy="67" r=".4" fill="#fff" opacity=".1"/></pattern>
-  </defs>
-  <g clip-path="url(#clip)">
-    <rect width="1180" height="610" fill="url(#bg)"/>
-    <circle cx="110" cy="100" r="210" fill="url(#orb)" filter="url(#blur)"/>
-    <circle cx="1050" cy="540" r="270" fill="#7c3aed" opacity=".12" filter="url(#blur)"/>
-    <rect width="1180" height="610" fill="url(#noise)" opacity=".42"/>
-    <g opacity=".55" stroke="#94a3b8" stroke-opacity=".11"><path d="M0 105H1180M0 210H1180M0 315H1180M0 420H1180M0 525H1180"/><path d="M95 0V610M200 0V610M305 0V610M410 0V610M515 0V610M620 0V610M725 0V610M830 0V610M935 0V610M1040 0V610"/></g>
-    <g transform="translate(30 38)">
-      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="url(#accent)" filter="url(#glow)">
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/>
-        <text x="0" y="68" font-size="88" font-weight="900">skx56</text>
-      </g>
-      <text x="4" y="156" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="42" font-weight="900">Saksham Ojha</text>
-      <text x="6" y="192" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">github.com/skx56</text>
-      <rect x="0" y="232" width="316" height="278" rx="26" fill="#020617" fill-opacity=".48" stroke="#334155" stroke-opacity=".55"/>
-      <g><circle cx="31" cy="288" r="5.8" fill="url(#accent)"/><text x="52" y="294" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17.2" font-weight="800">AI Product Engineer</text></g><g><circle cx="31" cy="340" r="5.8" fill="url(#accent)"/><text x="52" y="346" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17.2" font-weight="800">Applied AI Research</text></g><g><circle cx="31" cy="392" r="5.8" fill="url(#accent)"/><text x="52" y="398" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17.2" font-weight="800">Full-stack + ML Systems</text></g><g><circle cx="31" cy="444" r="5.8" fill="url(#accent)"/><text x="52" y="450" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17.2" font-weight="800">RAG • Agents • RL</text></g>
-    </g>
-    <g transform="translate(352 10)">
-      <rect width="808" height="590" rx="26" fill="#0f172a" fill-opacity=".86" stroke="#ffffff" stroke-opacity=".16"/>
-      <rect x="1" y="1" width="806" height="588" rx="25" fill="url(#shine)" opacity=".55"/>
-      <circle cx="29" cy="29" r="6" fill="#fb7185"/><circle cx="50" cy="29" r="6" fill="#fbbf24"/><circle cx="71" cy="29" r="6" fill="#34d399"/>
-      <text x="100" y="34" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">skx56@github: ~/about</text>
-      <path d="M0 58H808" stroke="#ffffff" stroke-opacity=".1"/>
-      <text x="32" y="86" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="30" font-weight="900">About Me</text>
-      <g>
-      <rect x="22" y="100" width="764" height="80" rx="18" fill="#111827" fill-opacity=".62" stroke="#334155" stroke-opacity=".72"/>
-      <rect x="22" y="100" width="8" height="80" rx="4" fill="#2563eb"/>
-      <circle cx="62" cy="140" r="23" fill="#2563eb" fill-opacity=".32" stroke="#2563eb" stroke-opacity=".65"/>
-      <text x="50" y="149" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="800">🔭</text>
-      <text x="101" y="131" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="900">Building</text>
-      <text x="101" y="156" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">AI-native products • AI agents • RAG systems</text>
-      <text x="101" y="173" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">ML pipelines • Applied AI research</text>
-    </g>
-<g>
-      <rect x="22" y="189" width="764" height="80" rx="18" fill="#111827" fill-opacity=".62" stroke="#334155" stroke-opacity=".72"/>
-      <rect x="22" y="189" width="8" height="80" rx="4" fill="#7c3aed"/>
-      <circle cx="62" cy="229" r="23" fill="#7c3aed" fill-opacity=".32" stroke="#7c3aed" stroke-opacity=".65"/>
-      <text x="50" y="238" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="800">👯</text>
-      <text x="101" y="220" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="900">Collaborating</text>
-      <text x="101" y="245" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">Agentic AI • Multimodal apps</text>
-      <text x="101" y="262" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">Retrieval systems • Developer tools • Applied ML</text>
-    </g>
-<g>
-      <rect x="22" y="278" width="764" height="80" rx="18" fill="#111827" fill-opacity=".62" stroke="#334155" stroke-opacity=".72"/>
-      <rect x="22" y="278" width="8" height="80" rx="4" fill="#059669"/>
-      <circle cx="62" cy="318" r="23" fill="#059669" fill-opacity=".32" stroke="#059669" stroke-opacity=".65"/>
-      <text x="50" y="327" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="800">🤝</text>
-      <text x="101" y="309" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="900">Help With</text>
-      <text x="101" y="334" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">AI reliability • Agent evaluation</text>
-      <text x="101" y="351" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">MLOps • Cloud deployment • Observability</text>
-    </g>
-<g>
-      <rect x="22" y="367" width="764" height="80" rx="18" fill="#111827" fill-opacity=".62" stroke="#334155" stroke-opacity=".72"/>
-      <rect x="22" y="367" width="8" height="80" rx="4" fill="#ea580c"/>
-      <circle cx="62" cy="407" r="23" fill="#ea580c" fill-opacity=".32" stroke="#ea580c" stroke-opacity=".65"/>
-      <text x="50" y="416" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="800">🌱</text>
-      <text x="101" y="398" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="900">Learning</text>
-      <text x="101" y="423" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">Reasoning models • Agentic RAG • RL</text>
-      <text x="101" y="440" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">Multimodal AI • AI safety • LLM evaluation</text>
-    </g>
-<g>
-      <rect x="22" y="456" width="764" height="80" rx="18" fill="#111827" fill-opacity=".62" stroke="#334155" stroke-opacity=".72"/>
-      <rect x="22" y="456" width="8" height="80" rx="4" fill="#dc2626"/>
-      <circle cx="62" cy="496" r="23" fill="#dc2626" fill-opacity=".32" stroke="#dc2626" stroke-opacity=".65"/>
-      <text x="50" y="505" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="800">💬</text>
-      <text x="101" y="487" fill="#f8fafc" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="900">Ask Me About</text>
-      <text x="101" y="512" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">AI agents • RAG • LLM evaluation • RL</text>
-      <text x="101" y="529" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.6" font-weight="800">ML pipelines • Computer vision • Data science</text>
-    </g>
-    </g>
-    <rect x="1" y="1" width="1178" height="608" rx="25" fill="none" stroke="url(#accent)" stroke-opacity=".75"/>
-    <rect x="1" y="1" width="1178" height="608" rx="25" fill="none" stroke="#fff" stroke-opacity=".17"><animate attributeName="stroke-opacity" values=".08;.38;.08" dur="3s" repeatCount="indefinite"/></rect>
-    <rect y="0" width="1180" height="3" fill="url(#accent)"><animate attributeName="y" values="0;607;0" dur="7s" repeatCount="indefinite"/></rect>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="432" viewBox="0 0 846 432" role="img">
+<title>Saksham Ojha — @skx56</title>
+<desc>ASCII portrait and profile. GitHub public stats as of December 19, 2026.</desc>
+<rect width="846" height="432" rx="12" fill="#161b22"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#e6edf3" xml:space="preserve">
+<text x="144.98" y="26.67" font-size="8.5" fill="#e6edf3" textLength="46.20" lengthAdjust="spacingAndGlyphs">,:,,    ..</text>
+<text x="112.64" y="36.34" font-size="8.5" fill="#e6edf3" textLength="78.54" lengthAdjust="spacingAndGlyphs">.Siiis##MHMMXsX#:</text>
+<text x="108.02" y="46.01" font-size="8.5" fill="#e6edf3" textLength="92.40" lengthAdjust="spacingAndGlyphs">;S####%%#HMMM#HHHMS:</text>
+<text x="103.40" y="55.68" font-size="8.5" fill="#e6edf3" textLength="115.50" lengthAdjust="spacingAndGlyphs">;##%%%@%%%%%%#H%##HMXXSsX</text>
+<text x="94.16" y="65.35" font-size="8.5" fill="#e6edf3" textLength="124.74" lengthAdjust="spacingAndGlyphs">sS%%@@%H#%%%%%###%#MMXMHHX:</text>
+<text x="89.54" y="75.02" font-size="8.5" fill="#e6edf3" textLength="143.22" lengthAdjust="spacingAndGlyphs">.##%%@%%HHH####HMMMMHMMH#HHM; .</text>
+<text x="89.54" y="84.69" font-size="8.5" fill="#e6edf3" textLength="143.22" lengthAdjust="spacingAndGlyphs">s#H##%MM%###%#H##HHHMH#HMMMHHss</text>
+<text x="84.92" y="94.36" font-size="8.5" fill="#e6edf3" textLength="152.46" lengthAdjust="spacingAndGlyphs">;%%#%H%#####%X#H#H#%%%%#MHMMH%#r;</text>
+<text x="84.92" y="104.03" font-size="8.5" fill="#e6edf3" textLength="152.46" lengthAdjust="spacingAndGlyphs">s%@%@@#%%%@#HSS##SX##%######%##H;</text>
+<text x="84.92" y="113.70" font-size="8.5" fill="#e6edf3" textLength="147.84" lengthAdjust="spacingAndGlyphs">;%@%@@@@%@SX#M;rXMssHHSH#%#%%%%:</text>
+<text x="84.92" y="123.37" font-size="8.5" fill="#e6edf3" textLength="147.84" lengthAdjust="spacingAndGlyphs">.%@@@%%%#Mirrii::iri;sXSssrs%%S;</text>
+<text x="89.54" y="133.04" font-size="8.5" fill="#e6edf3" textLength="138.60" lengthAdjust="spacingAndGlyphs">%@@%%##Hs;;:rSSSSSsi:::issrXX.</text>
+<text x="89.54" y="142.71" font-size="8.5" fill="#e6edf3" textLength="138.60" lengthAdjust="spacingAndGlyphs">r@@%#H#r;irSSsSSSSsr::iXSSSSi.</text>
+<text x="89.54" y="152.38" font-size="8.5" fill="#e6edf3" textLength="143.22" lengthAdjust="spacingAndGlyphs">,MXXSssrri::iirsssr;::;issrss;i</text>
+<text x="89.54" y="162.05" font-size="8.5" fill="#e6edf3" textLength="143.22" lengthAdjust="spacingAndGlyphs">rrris#HiiiiirssSsriiiiirSSSs,;,</text>
+<text x="89.54" y="171.72" font-size="8.5" fill="#e6edf3" textLength="138.60" lengthAdjust="spacingAndGlyphs">rrisisX;;:;:::;;;:;i;:;ii::r.r</text>
+<text x="89.54" y="181.39" font-size="8.5" fill="#e6edf3" textLength="138.60" lengthAdjust="spacingAndGlyphs">r;r;iis;;::;:::::::;:::i:::;s:</text>
+<text x="89.54" y="191.06" font-size="8.5" fill="#e6edf3" textLength="133.98" lengthAdjust="spacingAndGlyphs">,rr,r;ri;::::;;;;;;::::;;;;:;</text>
+<text x="94.16" y="200.73" font-size="8.5" fill="#e6edf3" textLength="129.36" lengthAdjust="spacingAndGlyphs">iir:irr;;:::::;::irr;:i;::::</text>
+<text x="98.78" y="210.40" font-size="8.5" fill="#e6edf3" textLength="124.74" lengthAdjust="spacingAndGlyphs">:isssrii;::;rriirssssrir:r.</text>
+<text x="108.02" y="220.07" font-size="8.5" fill="#e6edf3" textLength="110.88" lengthAdjust="spacingAndGlyphs">,SXsrrii:rrSriiirrissr;r</text>
+<text x="112.64" y="229.74" font-size="8.5" fill="#e6edf3" textLength="106.26" lengthAdjust="spacingAndGlyphs">iSSrrii;::;ii::::ii:;S.</text>
+<text x="112.64" y="239.41" font-size="8.5" fill="#e6edf3" textLength="101.64" lengthAdjust="spacingAndGlyphs">.sSSsrii;::::;;i;;::s:</text>
+<text x="98.78" y="249.08" font-size="8.5" fill="#e6edf3" textLength="110.88" lengthAdjust="spacingAndGlyphs">.;irsisSssiii:::;rrr;:s;</text>
+<text x="75.68" y="258.75" font-size="8.5" fill="#e6edf3" textLength="129.36" lengthAdjust="spacingAndGlyphs">.:r;SX##%s;irSXSssr;:::::;rs</text>
+<text x="71.06" y="268.42" font-size="8.5" fill="#e6edf3" textLength="143.22" lengthAdjust="spacingAndGlyphs">SH#%%#H%%%r;;;isSXXSSsrrrrsMsi.</text>
+<text x="66.44" y="278.09" font-size="8.5" fill="#e6edf3" textLength="161.70" lengthAdjust="spacingAndGlyphs">iHMH%%#MH%Sii;:;irsSXXXXXXM##H##Mr.</text>
+<text x="61.82" y="287.76" font-size="8.5" fill="#e6edf3" textLength="170.94" lengthAdjust="spacingAndGlyphs">:##HMM##HMHSi;:::;;irrssssrX%#HM%%Xi.</text>
+<text x="57.20" y="297.43" font-size="8.5" fill="#e6edf3" textLength="180.18" lengthAdjust="spacingAndGlyphs">s#HHHHMXH#HMHSi;:::::;;iiii;S#%#M##MMS.</text>
+<text x="52.58" y="307.10" font-size="8.5" fill="#e6edf3" textLength="184.80" lengthAdjust="spacingAndGlyphs">:###HHMMHMMMHHHXr::::::::;;::rH%#MH#MHMS</text>
+<text x="47.96" y="316.77" font-size="8.5" fill="#e6edf3" textLength="207.90" lengthAdjust="spacingAndGlyphs">:X######HMHHMMMHH#Si:::::::::;S##HM#MMMHMXs,.</text>
+<text x="34.10" y="326.44" font-size="8.5" fill="#e6edf3" textLength="226.38" lengthAdjust="spacingAndGlyphs">.rSMMHHMHH####HHHHMHH##Xsri:::;iSH#%HHHXM##MMXXXr</text>
+<text x="29.48" y="336.11" font-size="8.5" fill="#e6edf3" textLength="240.24" lengthAdjust="spacingAndGlyphs">iMMMMMMMMMMMMH###%#MXMH##MMMHHHMMM###HHMH##HMMMMMXSi</text>
+<text x="20.24" y="345.78" font-size="8.5" fill="#e6edf3" textLength="254.10" lengthAdjust="spacingAndGlyphs">.MHHHMMMMMMMMMMMHHH##%H#MH##HHHHHHMHH#H#H#H#HMMMMMMMXX;</text>
+<text x="20.24" y="355.45" font-size="8.5" fill="#e6edf3" textLength="254.10" lengthAdjust="spacingAndGlyphs">X##MHMMMMMMMMMMMMHHMH#H###XHHHMMMMMH##MXM#HHHMMMMMMMMMX</text>
+<text x="15.62" y="365.12" font-size="8.5" fill="#e6edf3" textLength="263.34" lengthAdjust="spacingAndGlyphs">r##HMMMMMMMMMMMMMMMHMMH#M##XSMHMMMMMH#HXX##HHMMMMMMMHMHXr</text>
+<text x="15.62" y="374.79" font-size="8.5" fill="#e6edf3" textLength="263.34" lengthAdjust="spacingAndGlyphs">##HMMMMMHMMHMMMMMMMMMMM#HHH##SXHMMMMH#XX#HHHHMMMMMMHHMHMX</text>
+<text x="11.00" y="384.46" font-size="8.5" fill="#e6edf3" textLength="272.58" lengthAdjust="spacingAndGlyphs">s##HMMMMMMHMHHMMMMMMMMMM#MHMMH#HXMMMM#XX#HHH#HMMMMMMM#HHMXr</text>
+<text x="11.00" y="394.13" font-size="8.5" fill="#e6edf3" textLength="286.44" lengthAdjust="spacingAndGlyphs">###MMMMMMMHHM#HMMMMMMMMM#HHMMMMHHSHMHHX#HHMM#HMMMMMMM#HHMXX.;.</text>
+<text x="11.00" y="403.80" font-size="8.5" fill="#e6edf3" textLength="286.44" lengthAdjust="spacingAndGlyphs">###MMMMMHHM#HH#MHHMMMMMMHHHMMMHMHHXH#XHMHMMM##MMMMMMM##HHMXs;.</text>
+<text x="11.00" y="413.47" font-size="8.5" fill="#e6edf3" textLength="277.20" lengthAdjust="spacingAndGlyphs">###MMMMMH#HH###MMHMMMMMMH#HMMMMHMHMXXXHMMMMM#MHMMMMHM##HHMXr</text>
+<text x="317.00" y="24.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">saksham@github ──────────────────────────────────────────────────────</text>
+<text x="317.00" y="40.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="40.00" font-size="12.3" fill="#ffa657" textLength="29.60" lengthAdjust="spacingAndGlyphs">Name</text>
+<text x="361.40" y="40.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="376.20" y="40.00" font-size="12.3" fill="#484f58" textLength="177.60" lengthAdjust="spacingAndGlyphs">........................</text>
+<text x="561.20" y="40.00" font-size="12.3" fill="#a5d6ff" textLength="88.80" lengthAdjust="spacingAndGlyphs">Saksham Ojha</text>
+<text x="317.00" y="56.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="56.00" font-size="12.3" fill="#ffa657" textLength="29.60" lengthAdjust="spacingAndGlyphs">Host</text>
+<text x="361.40" y="56.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="376.20" y="56.00" font-size="12.3" fill="#484f58" textLength="185.00" lengthAdjust="spacingAndGlyphs">.........................</text>
+<text x="568.60" y="56.00" font-size="12.3" fill="#a5d6ff" textLength="81.40" lengthAdjust="spacingAndGlyphs">IIT Roorkee</text>
+<text x="317.00" y="72.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="72.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">Degree</text>
+<text x="376.20" y="72.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="391.00" y="72.00" font-size="12.3" fill="#484f58" textLength="96.20" lengthAdjust="spacingAndGlyphs">.............</text>
+<text x="494.60" y="72.00" font-size="12.3" fill="#a5d6ff" textLength="155.40" lengthAdjust="spacingAndGlyphs">B.Tech, Class of 2027</text>
+<text x="317.00" y="88.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="88.00" font-size="12.3" fill="#ffa657" textLength="59.20" lengthAdjust="spacingAndGlyphs">Location</text>
+<text x="391.00" y="88.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="405.80" y="88.00" font-size="12.3" fill="#484f58" textLength="133.20" lengthAdjust="spacingAndGlyphs">..................</text>
+<text x="546.40" y="88.00" font-size="12.3" fill="#a5d6ff" textLength="103.60" lengthAdjust="spacingAndGlyphs">Roorkee, India</text>
+<text x="317.00" y="104.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="317.00" y="120.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="120.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Languages</text>
+<text x="398.40" y="120.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="413.20" y="120.00" font-size="12.3" fill="#484f58" textLength="22.20" lengthAdjust="spacingAndGlyphs">...</text>
+<text x="442.80" y="120.00" font-size="12.3" fill="#a5d6ff" textLength="207.20" lengthAdjust="spacingAndGlyphs">Python, C++, TypeScript, SQL</text>
+<text x="317.00" y="136.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="136.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Tools</text>
+<text x="368.80" y="136.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="383.60" y="136.00" font-size="12.3" fill="#484f58" textLength="59.20" lengthAdjust="spacingAndGlyphs">........</text>
+<text x="450.20" y="136.00" font-size="12.3" fill="#a5d6ff" textLength="199.80" lengthAdjust="spacingAndGlyphs">Docker, Git, PyTorch, FAISS</text>
+<text x="317.00" y="152.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="152.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Focus</text>
+<text x="368.80" y="152.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="383.60" y="152.00" font-size="12.3" fill="#484f58" textLength="37.00" lengthAdjust="spacingAndGlyphs">.....</text>
+<text x="428.00" y="152.00" font-size="12.3" fill="#a5d6ff" textLength="222.00" lengthAdjust="spacingAndGlyphs">LLM evaluation, AI agents, RAG</text>
+<text x="317.00" y="168.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="168.00" font-size="12.3" fill="#ffa657" textLength="81.40" lengthAdjust="spacingAndGlyphs">Internships</text>
+<text x="413.20" y="168.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="428.00" y="168.00" font-size="12.3" fill="#484f58" textLength="14.80" lengthAdjust="spacingAndGlyphs">..</text>
+<text x="450.20" y="168.00" font-size="12.3" fill="#a5d6ff" textLength="259.00" lengthAdjust="spacingAndGlyphs">Jastro, Edden Internet, SR Medicare</text>
+<text x="317.00" y="184.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="317.00" y="200.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ Research ──────────────────────────────────────────────────────────</text>
+<text x="317.00" y="216.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="216.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Paper</text>
+<text x="368.80" y="216.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="383.60" y="216.00" font-size="12.3" fill="#484f58" textLength="140.60" lengthAdjust="spacingAndGlyphs">...................</text>
+<text x="531.60" y="216.00" font-size="12.3" fill="#a5d6ff" textLength="118.40" lengthAdjust="spacingAndGlyphs">When Judges Flip</text>
+<text x="317.00" y="232.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="232.00" font-size="12.3" fill="#ffa657" textLength="59.20" lengthAdjust="spacingAndGlyphs">Accepted</text>
+<text x="391.00" y="232.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="405.80" y="232.00" font-size="12.3" fill="#484f58" textLength="103.60" lengthAdjust="spacingAndGlyphs">..............</text>
+<text x="516.80" y="232.00" font-size="12.3" fill="#a5d6ff" textLength="133.20" lengthAdjust="spacingAndGlyphs">ACM IKDD CODS 2026</text>
+<text x="317.00" y="248.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="248.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Topic</text>
+<text x="368.80" y="248.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="383.60" y="248.00" font-size="12.3" fill="#484f58" textLength="37.00" lengthAdjust="spacingAndGlyphs">.....</text>
+<text x="428.00" y="248.00" font-size="12.3" fill="#a5d6ff" textLength="222.00" lengthAdjust="spacingAndGlyphs">How consistent are LLM judges?</text>
+<text x="317.00" y="264.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="317.00" y="280.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ Contact ───────────────────────────────────────────────────────────</text>
+<text x="317.00" y="296.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="296.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">GitHub</text>
+<text x="376.20" y="296.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="391.00" y="296.00" font-size="12.3" fill="#484f58" textLength="207.20" lengthAdjust="spacingAndGlyphs">............................</text>
+<text x="605.60" y="296.00" font-size="12.3" fill="#a5d6ff" textLength="44.40" lengthAdjust="spacingAndGlyphs">@skx56</text>
+<text x="317.00" y="312.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="312.00" font-size="12.3" fill="#ffa657" textLength="59.20" lengthAdjust="spacingAndGlyphs">LinkedIn</text>
+<text x="391.00" y="312.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="405.80" y="312.00" font-size="12.3" fill="#484f58" textLength="51.80" lengthAdjust="spacingAndGlyphs">.......</text>
+<text x="465.00" y="312.00" font-size="12.3" fill="#a5d6ff" textLength="185.00" lengthAdjust="spacingAndGlyphs">in/saksham-ojha-472706292</text>
+<text x="317.00" y="328.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="328.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Portfolio</text>
+<text x="398.40" y="328.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="413.20" y="328.00" font-size="12.3" fill="#484f58" textLength="118.40" lengthAdjust="spacingAndGlyphs">................</text>
+<text x="539.00" y="328.00" font-size="12.3" fill="#a5d6ff" textLength="111.00" lengthAdjust="spacingAndGlyphs">skx56.github.io</text>
+<text x="317.00" y="344.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="317.00" y="360.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ GitHub Stats ──────────────────────────────────────────────────────</text>
+<text x="317.00" y="376.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="376.00" font-size="12.3" fill="#ffa657" textLength="88.80" lengthAdjust="spacingAndGlyphs">Public repos</text>
+<text x="420.60" y="376.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="435.40" y="376.00" font-size="12.3" fill="#484f58" textLength="14.80" lengthAdjust="spacingAndGlyphs">..</text>
+<text x="457.60" y="376.00" font-size="12.3" fill="#a5d6ff" textLength="14.80" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="479.80" y="376.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
+<text x="494.60" y="376.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Stars</text>
+<text x="531.60" y="376.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="546.40" y="376.00" font-size="12.3" fill="#484f58" textLength="44.40" lengthAdjust="spacingAndGlyphs">......</text>
+<text x="598.20" y="376.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="613.00" y="376.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
+<text x="627.80" y="376.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Followers</text>
+<text x="694.40" y="376.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="709.20" y="376.00" font-size="12.3" fill="#484f58" textLength="51.80" lengthAdjust="spacingAndGlyphs">.......</text>
+<text x="768.40" y="376.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="317.00" y="392.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="392.00" font-size="12.3" fill="#ffa657" textLength="103.60" lengthAdjust="spacingAndGlyphs">Public commits</text>
+<text x="435.40" y="392.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="450.20" y="392.00" font-size="12.3" fill="#484f58" textLength="170.20" lengthAdjust="spacingAndGlyphs">.......................</text>
+<text x="627.80" y="392.00" font-size="12.3" fill="#a5d6ff" textLength="22.20" lengthAdjust="spacingAndGlyphs">338</text>
+<text x="317.00" y="408.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="408.00" font-size="12.3" fill="#ffa657" textLength="148.00" lengthAdjust="spacingAndGlyphs">Public pull requests</text>
+<text x="479.80" y="408.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="494.60" y="408.00" font-size="12.3" fill="#484f58" textLength="59.20" lengthAdjust="spacingAndGlyphs">........</text>
+<text x="561.20" y="408.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="576.00" y="408.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
+<text x="590.80" y="408.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">Merged</text>
+<text x="635.20" y="408.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="650.00" y="408.00" font-size="12.3" fill="#484f58" textLength="111.00" lengthAdjust="spacingAndGlyphs">...............</text>
+<text x="768.40" y="408.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
+</g></svg>
