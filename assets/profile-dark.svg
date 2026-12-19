@@ -82,79 +82,79 @@
 <text x="383.60" y="152.00" font-size="12.3" fill="#484f58" textLength="37.00" lengthAdjust="spacingAndGlyphs">.....</text>
 <text x="428.00" y="152.00" font-size="12.3" fill="#a5d6ff" textLength="222.00" lengthAdjust="spacingAndGlyphs">LLM evaluation, AI agents, RAG</text>
 <text x="317.00" y="168.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="317.00" y="184.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ GitHub Stats ──────────────────────────────────────────────────────</text>
+<text x="317.00" y="184.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ Achievements ──────────────────────────────────────────────────────</text>
 <text x="317.00" y="200.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="200.00" font-size="12.3" fill="#ffa657" textLength="88.80" lengthAdjust="spacingAndGlyphs">Public repos</text>
-<text x="420.60" y="200.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="435.40" y="200.00" font-size="12.3" fill="#484f58" textLength="14.80" lengthAdjust="spacingAndGlyphs">..</text>
-<text x="457.60" y="200.00" font-size="12.3" fill="#a5d6ff" textLength="14.80" lengthAdjust="spacingAndGlyphs">50</text>
-<text x="479.80" y="200.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
-<text x="494.60" y="200.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Stars</text>
-<text x="531.60" y="200.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="546.40" y="200.00" font-size="12.3" fill="#484f58" textLength="44.40" lengthAdjust="spacingAndGlyphs">......</text>
-<text x="598.20" y="200.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
-<text x="613.00" y="200.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
-<text x="627.80" y="200.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Followers</text>
-<text x="694.40" y="200.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="709.20" y="200.00" font-size="12.3" fill="#484f58" textLength="51.80" lengthAdjust="spacingAndGlyphs">.......</text>
-<text x="768.40" y="200.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="331.80" y="200.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Paper</text>
+<text x="368.80" y="200.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="383.60" y="200.00" font-size="12.3" fill="#484f58" textLength="37.00" lengthAdjust="spacingAndGlyphs">.....</text>
+<text x="428.00" y="200.00" font-size="12.3" fill="#a5d6ff" textLength="347.80" lengthAdjust="spacingAndGlyphs">When Judges Flip (ACM IKDD CODS 2026, accepted)</text>
 <text x="317.00" y="216.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="216.00" font-size="12.3" fill="#ffa657" textLength="103.60" lengthAdjust="spacingAndGlyphs">Public commits</text>
-<text x="435.40" y="216.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="450.20" y="216.00" font-size="12.3" fill="#484f58" textLength="170.20" lengthAdjust="spacingAndGlyphs">.......................</text>
-<text x="627.80" y="216.00" font-size="12.3" fill="#a5d6ff" textLength="22.20" lengthAdjust="spacingAndGlyphs">338</text>
+<text x="331.80" y="216.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Hackathon</text>
+<text x="398.40" y="216.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="413.20" y="216.00" font-size="12.3" fill="#484f58" textLength="192.40" lengthAdjust="spacingAndGlyphs">..........................</text>
+<text x="613.00" y="216.00" font-size="12.3" fill="#a5d6ff" textLength="162.80" lengthAdjust="spacingAndGlyphs">IndeHub Hackathon 2025</text>
 <text x="317.00" y="232.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="232.00" font-size="12.3" fill="#ffa657" textLength="148.00" lengthAdjust="spacingAndGlyphs">Public pull requests</text>
-<text x="479.80" y="232.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="494.60" y="232.00" font-size="12.3" fill="#484f58" textLength="59.20" lengthAdjust="spacingAndGlyphs">........</text>
-<text x="561.20" y="232.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">3</text>
-<text x="576.00" y="232.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
-<text x="590.80" y="232.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">Merged</text>
-<text x="635.20" y="232.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="650.00" y="232.00" font-size="12.3" fill="#484f58" textLength="111.00" lengthAdjust="spacingAndGlyphs">...............</text>
-<text x="768.40" y="232.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="331.80" y="232.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Hackathon</text>
+<text x="398.40" y="232.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="413.20" y="232.00" font-size="12.3" fill="#484f58" textLength="111.00" lengthAdjust="spacingAndGlyphs">...............</text>
+<text x="531.60" y="232.00" font-size="12.3" fill="#a5d6ff" textLength="244.20" lengthAdjust="spacingAndGlyphs">Google Cloud Gen AI Exchange 2025</text>
 <text x="317.00" y="248.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="317.00" y="264.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ Achievements ──────────────────────────────────────────────────────</text>
+<text x="331.80" y="248.00" font-size="12.3" fill="#ffa657" textLength="88.80" lengthAdjust="spacingAndGlyphs">Scholarships</text>
+<text x="420.60" y="248.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="435.40" y="248.00" font-size="12.3" fill="#484f58" textLength="251.60" lengthAdjust="spacingAndGlyphs">..................................</text>
+<text x="694.40" y="248.00" font-size="12.3" fill="#a5d6ff" textLength="81.40" lengthAdjust="spacingAndGlyphs">NTSE, JSTSE</text>
+<text x="317.00" y="264.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
+<text x="331.80" y="264.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Merit</text>
+<text x="368.80" y="264.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="383.60" y="264.00" font-size="12.3" fill="#484f58" textLength="162.80" lengthAdjust="spacingAndGlyphs">......................</text>
+<text x="553.80" y="264.00" font-size="12.3" fill="#a5d6ff" textLength="222.00" lengthAdjust="spacingAndGlyphs">IOQM 2020 Certificate of Merit</text>
 <text x="317.00" y="280.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="280.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Paper</text>
-<text x="368.80" y="280.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="383.60" y="280.00" font-size="12.3" fill="#484f58" textLength="37.00" lengthAdjust="spacingAndGlyphs">.....</text>
-<text x="428.00" y="280.00" font-size="12.3" fill="#a5d6ff" textLength="347.80" lengthAdjust="spacingAndGlyphs">When Judges Flip (ACM IKDD CODS 2026, accepted)</text>
-<text x="317.00" y="296.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="296.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">Winner</text>
-<text x="376.20" y="296.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="391.00" y="296.00" font-size="12.3" fill="#484f58" textLength="214.60" lengthAdjust="spacingAndGlyphs">.............................</text>
-<text x="613.00" y="296.00" font-size="12.3" fill="#a5d6ff" textLength="162.80" lengthAdjust="spacingAndGlyphs">IndeHub Hackathon 2025</text>
+<text x="317.00" y="296.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ Contact ───────────────────────────────────────────────────────────</text>
 <text x="317.00" y="312.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="312.00" font-size="12.3" fill="#ffa657" textLength="96.20" lengthAdjust="spacingAndGlyphs">2nd runner-up</text>
-<text x="428.00" y="312.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="442.80" y="312.00" font-size="12.3" fill="#484f58" textLength="81.40" lengthAdjust="spacingAndGlyphs">...........</text>
-<text x="531.60" y="312.00" font-size="12.3" fill="#a5d6ff" textLength="244.20" lengthAdjust="spacingAndGlyphs">Google Cloud Gen AI Exchange 2025</text>
+<text x="331.80" y="312.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">GitHub</text>
+<text x="376.20" y="312.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="391.00" y="312.00" font-size="12.3" fill="#484f58" textLength="207.20" lengthAdjust="spacingAndGlyphs">............................</text>
+<text x="605.60" y="312.00" font-size="12.3" fill="#a5d6ff" textLength="44.40" lengthAdjust="spacingAndGlyphs">@skx56</text>
 <text x="317.00" y="328.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="328.00" font-size="12.3" fill="#ffa657" textLength="88.80" lengthAdjust="spacingAndGlyphs">Scholarships</text>
-<text x="420.60" y="328.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="435.40" y="328.00" font-size="12.3" fill="#484f58" textLength="88.80" lengthAdjust="spacingAndGlyphs">............</text>
-<text x="531.60" y="328.00" font-size="12.3" fill="#a5d6ff" textLength="244.20" lengthAdjust="spacingAndGlyphs">NTSE (Top 2,000), JSTSE (Rank 24)</text>
+<text x="331.80" y="328.00" font-size="12.3" fill="#ffa657" textLength="59.20" lengthAdjust="spacingAndGlyphs">LinkedIn</text>
+<text x="391.00" y="328.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="405.80" y="328.00" font-size="12.3" fill="#484f58" textLength="51.80" lengthAdjust="spacingAndGlyphs">.......</text>
+<text x="465.00" y="328.00" font-size="12.3" fill="#a5d6ff" textLength="185.00" lengthAdjust="spacingAndGlyphs">in/saksham-ojha-472706292</text>
 <text x="317.00" y="344.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="344.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Merit</text>
-<text x="368.80" y="344.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="383.60" y="344.00" font-size="12.3" fill="#484f58" textLength="81.40" lengthAdjust="spacingAndGlyphs">...........</text>
-<text x="472.40" y="344.00" font-size="12.3" fill="#a5d6ff" textLength="303.40" lengthAdjust="spacingAndGlyphs">IOQM 2020 (Top 300, Certificate of Merit)</text>
+<text x="331.80" y="344.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Portfolio</text>
+<text x="398.40" y="344.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="413.20" y="344.00" font-size="12.3" fill="#484f58" textLength="118.40" lengthAdjust="spacingAndGlyphs">................</text>
+<text x="539.00" y="344.00" font-size="12.3" fill="#a5d6ff" textLength="111.00" lengthAdjust="spacingAndGlyphs">skx56.github.io</text>
 <text x="317.00" y="360.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="317.00" y="376.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ Contact ───────────────────────────────────────────────────────────</text>
+<text x="317.00" y="376.00" font-size="12.3" fill="#e6edf3" textLength="510.60" lengthAdjust="spacingAndGlyphs">─ GitHub Stats ──────────────────────────────────────────────────────</text>
 <text x="317.00" y="392.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="392.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">GitHub</text>
-<text x="376.20" y="392.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="391.00" y="392.00" font-size="12.3" fill="#484f58" textLength="207.20" lengthAdjust="spacingAndGlyphs">............................</text>
-<text x="605.60" y="392.00" font-size="12.3" fill="#a5d6ff" textLength="44.40" lengthAdjust="spacingAndGlyphs">@skx56</text>
+<text x="331.80" y="392.00" font-size="12.3" fill="#ffa657" textLength="88.80" lengthAdjust="spacingAndGlyphs">Public repos</text>
+<text x="420.60" y="392.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="435.40" y="392.00" font-size="12.3" fill="#484f58" textLength="14.80" lengthAdjust="spacingAndGlyphs">..</text>
+<text x="457.60" y="392.00" font-size="12.3" fill="#a5d6ff" textLength="14.80" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="479.80" y="392.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
+<text x="494.60" y="392.00" font-size="12.3" fill="#ffa657" textLength="37.00" lengthAdjust="spacingAndGlyphs">Stars</text>
+<text x="531.60" y="392.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="546.40" y="392.00" font-size="12.3" fill="#484f58" textLength="44.40" lengthAdjust="spacingAndGlyphs">......</text>
+<text x="598.20" y="392.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="613.00" y="392.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
+<text x="627.80" y="392.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Followers</text>
+<text x="694.40" y="392.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="709.20" y="392.00" font-size="12.3" fill="#484f58" textLength="51.80" lengthAdjust="spacingAndGlyphs">.......</text>
+<text x="768.40" y="392.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
 <text x="317.00" y="408.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="408.00" font-size="12.3" fill="#ffa657" textLength="59.20" lengthAdjust="spacingAndGlyphs">LinkedIn</text>
-<text x="391.00" y="408.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="405.80" y="408.00" font-size="12.3" fill="#484f58" textLength="51.80" lengthAdjust="spacingAndGlyphs">.......</text>
-<text x="465.00" y="408.00" font-size="12.3" fill="#a5d6ff" textLength="185.00" lengthAdjust="spacingAndGlyphs">in/saksham-ojha-472706292</text>
+<text x="331.80" y="408.00" font-size="12.3" fill="#ffa657" textLength="103.60" lengthAdjust="spacingAndGlyphs">Public commits</text>
+<text x="435.40" y="408.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="450.20" y="408.00" font-size="12.3" fill="#484f58" textLength="170.20" lengthAdjust="spacingAndGlyphs">.......................</text>
+<text x="627.80" y="408.00" font-size="12.3" fill="#a5d6ff" textLength="22.20" lengthAdjust="spacingAndGlyphs">338</text>
 <text x="317.00" y="424.00" font-size="12.3" fill="#484f58" textLength="7.40" lengthAdjust="spacingAndGlyphs">·</text>
-<text x="331.80" y="424.00" font-size="12.3" fill="#ffa657" textLength="66.60" lengthAdjust="spacingAndGlyphs">Portfolio</text>
-<text x="398.40" y="424.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
-<text x="413.20" y="424.00" font-size="12.3" fill="#484f58" textLength="118.40" lengthAdjust="spacingAndGlyphs">................</text>
-<text x="539.00" y="424.00" font-size="12.3" fill="#a5d6ff" textLength="111.00" lengthAdjust="spacingAndGlyphs">skx56.github.io</text>
+<text x="331.80" y="424.00" font-size="12.3" fill="#ffa657" textLength="148.00" lengthAdjust="spacingAndGlyphs">Public pull requests</text>
+<text x="479.80" y="424.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="494.60" y="424.00" font-size="12.3" fill="#484f58" textLength="59.20" lengthAdjust="spacingAndGlyphs">........</text>
+<text x="561.20" y="424.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="576.00" y="424.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">|</text>
+<text x="590.80" y="424.00" font-size="12.3" fill="#ffa657" textLength="44.40" lengthAdjust="spacingAndGlyphs">Merged</text>
+<text x="635.20" y="424.00" font-size="12.3" fill="#e6edf3" textLength="7.40" lengthAdjust="spacingAndGlyphs">:</text>
+<text x="650.00" y="424.00" font-size="12.3" fill="#484f58" textLength="111.00" lengthAdjust="spacingAndGlyphs">...............</text>
+<text x="768.40" y="424.00" font-size="12.3" fill="#a5d6ff" textLength="7.40" lengthAdjust="spacingAndGlyphs">1</text>
 </g></svg>
